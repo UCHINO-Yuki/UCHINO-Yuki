@@ -17,9 +17,9 @@
 
 <rect width="370" height="10" x="20" y="60" rx="5" ry="5" fill="#3D444D" />
 <g clip-path="url(#roundedClip)">
-	<rect x="20.000000" y="60" width="189.549000" height="10" fill="#f34b7d"> <title>C++ 51.77%</title> </rect>
-	<rect x="211.549000" y="60" width="121.543000" height="10" fill="#3A4E3A"> <title>Cuda 33.39%</title> </rect>
-	<rect x="335.092000" y="60" width="17.129000" height="10" fill="#e16737"> <title>MATLAB 5.17%</title> </rect>
+	<rect x="20.000000" y="60" width="189.401000" height="10" fill="#f34b7d"> <title>C++ 51.73%</title> </rect>
+	<rect x="211.401000" y="60" width="121.432000" height="10" fill="#3A4E3A"> <title>Cuda 33.36%</title> </rect>
+	<rect x="334.833000" y="60" width="17.388000" height="10" fill="#e16737"> <title>MATLAB 5.24%</title> </rect>
 	<rect x="354.221000" y="60" width="9.655000" height="10" fill="#3572A5"> <title>Python 3.15%</title> </rect>
 	<rect x="365.876000" y="60" width="4.623000" height="10" fill="#555555"> <title>C 1.79%</title> </rect>
 	<rect x="372.499000" y="60" width="2.477000" height="10" fill="#427819"> <title>Makefile 1.21%</title> </rect>
@@ -32,11 +32,11 @@
 </g>
 
 <circle cx="30" cy="105" r="6" fill="#f34b7d" />
-<text x="46" y="109" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>C++</tspan> 51.77%</text>
+<text x="46" y="109" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>C++</tspan> 51.73%</text>
 <circle cx="225" cy="105" r="6" fill="#3A4E3A" />
-<text x="241" y="109" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Cuda</tspan> 33.39%</text>
+<text x="241" y="109" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Cuda</tspan> 33.36%</text>
 <circle cx="30" cy="129" r="6" fill="#e16737" />
-<text x="46" y="133" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>MATLAB</tspan> 5.17%</text>
+<text x="46" y="133" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>MATLAB</tspan> 5.24%</text>
 <circle cx="225" cy="129" r="6" fill="#3572A5" />
 <text x="241" y="133" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Python</tspan> 3.15%</text>
 <circle cx="30" cy="153" r="6" fill="#555555" />
